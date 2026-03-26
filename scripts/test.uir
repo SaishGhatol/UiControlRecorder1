@@ -1,0 +1,1646 @@
+﻿UIR|5
+count=86
+[STEP]
+type=LeftClick
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_1.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_1.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_1.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_1.bmp
+windowTitle=
+windowClass=Shell_TrayWnd
+processName=explorer.exe
+automationId=Appid: Microsoft.WindowsNotepad_8wekyb3d8bbwe!App
+name=Notepad - 1 running window
+className=Taskbar.TaskListButtonAutomationPeer
+controlType=Button
+xPath=Pane\t\tDesktop 2\pPane\t\tTaskbar\pPane\t\t\pPane\tTaskbarFrame\t\pButton\tAppid: Microsoft.WindowsNotepad_8wekyb3d8bbwe!App\tNotepad - 1 running window
+pid=11124
+screenRect=1208,1020,1263,1080
+windowRelativeRect=1208,0,1263,60
+clickPointScreen=1238,1038
+clickPointWindow=1238,18
+clickOffset=30,18
+clickAnchorX=0.5454545455
+clickAnchorY=0.3
+parentChain=Taskbar|Desktop 2
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_2.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_2.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_2.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_2.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=Untitled - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_3.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_3.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_3.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_3.bmp
+vkCode=65
+vkName=A
+scanCode=30
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*s - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_4.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_4.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_4.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_4.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*sa - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_5.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_5.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_5.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_5.bmp
+vkCode=65
+vkName=A
+scanCode=30
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*sa - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_6.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_6.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_6.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_6.bmp
+vkCode=73
+vkName=I
+scanCode=23
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*sa - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_7.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_7.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_7.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_7.bmp
+vkCode=73
+vkName=I
+scanCode=23
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*sai - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_8.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_8.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_8.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_8.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*sai - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_9.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_9.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_9.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_9.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*sais - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_10.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_10.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_10.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_10.bmp
+vkCode=74
+vkName=J
+scanCode=36
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*sais - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_11.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_11.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_11.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_11.bmp
+vkCode=74
+vkName=J
+scanCode=36
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_12.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_12.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_12.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_12.bmp
+vkCode=32
+vkName=Space
+scanCode=57
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_13.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_13.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_13.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_13.bmp
+vkCode=32
+vkName=Space
+scanCode=57
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_14.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_14.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_14.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_14.bmp
+vkCode=71
+vkName=G
+scanCode=34
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_15.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_15.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_15.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_15.bmp
+vkCode=71
+vkName=G
+scanCode=34
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj g - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_16.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_16.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_16.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_16.bmp
+vkCode=72
+vkName=H
+scanCode=35
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj g - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_17.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_17.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_17.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_17.bmp
+vkCode=72
+vkName=H
+scanCode=35
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj gh - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_18.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_18.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_18.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_18.bmp
+vkCode=65
+vkName=A
+scanCode=30
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj gh - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_19.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_19.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_19.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_19.bmp
+vkCode=65
+vkName=A
+scanCode=30
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj gha - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_20.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_20.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_20.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_20.bmp
+vkCode=84
+vkName=T
+scanCode=20
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj gha - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_21.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_21.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_21.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_21.bmp
+vkCode=84
+vkName=T
+scanCode=20
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj ghat - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_22.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_22.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_22.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_22.bmp
+vkCode=79
+vkName=O
+scanCode=24
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj ghat - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_23.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_23.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_23.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_23.bmp
+vkCode=79
+vkName=O
+scanCode=24
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj ghato - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_24.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_24.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_24.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_24.bmp
+vkCode=76
+vkName=L
+scanCode=38
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj ghato - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_25.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_25.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_25.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_25.bmp
+vkCode=76
+vkName=L
+scanCode=38
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj ghatol - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_26.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_26.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_26.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_26.bmp
+vkCode=32
+vkName=Space
+scanCode=57
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj ghatol - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_27.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_27.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_27.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_27.bmp
+vkCode=32
+vkName=Space
+scanCode=57
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_28.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_28.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_28.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_28.bmp
+vkCode=50
+vkName=2
+scanCode=3
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_29.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_29.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_29.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_29.bmp
+vkCode=50
+vkName=2
+scanCode=3
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_30.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_30.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_30.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_30.bmp
+vkCode=48
+vkName=0
+scanCode=11
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_31.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_31.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_31.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_31.bmp
+vkCode=48
+vkName=0
+scanCode=11
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 20 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_32.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_32.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_32.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_32.bmp
+vkCode=51
+vkName=3
+scanCode=4
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 20 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_33.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_33.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_33.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_33.bmp
+vkCode=51
+vkName=3
+scanCode=4
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 203 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_34.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_34.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_34.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_34.bmp
+vkCode=57
+vkName=9
+scanCode=10
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 203 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_35.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_35.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_35.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_35.bmp
+vkCode=57
+vkName=9
+scanCode=10
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_36.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_36.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_36.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_36.bmp
+vkCode=77
+vkName=M
+scanCode=50
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039 - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_37.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_37.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_37.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_37.bmp
+vkCode=77
+vkName=M
+scanCode=50
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_38.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_38.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_38.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_38.bmp
+vkCode=51
+vkName=3
+scanCode=4
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_39.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_39.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_39.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_39.bmp
+vkCode=51
+vkName=3
+scanCode=4
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m# - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_40.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_40.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_40.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_40.bmp
+vkCode=52
+vkName=4
+scanCode=5
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m## - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_41.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_41.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_41.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_41.bmp
+vkCode=52
+vkName=4
+scanCode=5
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_42.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_42.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_42.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_42.bmp
+vkCode=52
+vkName=4
+scanCode=5
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_43.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_43.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_43.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_43.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_44.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_44.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_44.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_44.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_45.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_45.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_45.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_45.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_46.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_46.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_46.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_46.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_47.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_47.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_47.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_47.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_48.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_48.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_48.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_48.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_49.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_49.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_49.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_49.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_50.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_50.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_50.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_50.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_51.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_51.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_51.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_51.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_52.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_52.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_52.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_52.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_53.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_53.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_53.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_53.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_54.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_54.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_54.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_54.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_55.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_55.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_55.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_55.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_56.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_56.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_56.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_56.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_57.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_57.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_57.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_57.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_58.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_58.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_58.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_58.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_59.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_59.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_59.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_59.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_60.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_60.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_60.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_60.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_61.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_61.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_61.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_61.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_62.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_62.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_62.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_62.bmp
+vkCode=37
+vkName=Left
+scanCode=75
+extended=1
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_63.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_63.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_63.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_63.bmp
+vkCode=17
+vkName=Control
+scanCode=29
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_64.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_64.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_64.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_64.bmp
+vkCode=17
+vkName=Control
+scanCode=29
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_65.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_65.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_65.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_65.bmp
+vkCode=65
+vkName=A
+scanCode=30
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_66.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_66.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_66.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_66.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol A2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_67.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_67.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_67.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_67.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol AS2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_68.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_68.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_68.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_68.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASS2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_69.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_69.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_69.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_69.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSS2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_70.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_70.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_70.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_70.bmp
+vkCode=32
+vkName=Space
+scanCode=57
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_71.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_71.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_71.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_71.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_72.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_72.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_72.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_72.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS S2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_73.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_73.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_73.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_73.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SS2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_74.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_74.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_74.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_74.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SSS2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_75.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_75.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_75.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_75.bmp
+vkCode=32
+vkName=Space
+scanCode=57
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SSSS2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_76.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_76.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_76.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_76.bmp
+vkCode=32
+vkName=Space
+scanCode=57
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SSSS 2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_77.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_77.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_77.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_77.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SSSS  2039m##$$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_78.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_78.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_78.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_78.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SSSS  S2039m##$$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_79.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_79.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_79.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_79.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SSSS  SS2039m##$ - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_80.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_80.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_80.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_80.bmp
+vkCode=83
+vkName=S
+scanCode=31
+extended=0
+isKeyUp=0
+modifiers=Shift
+text=
+postDelay=0
+windowTitle=*saisj Ghatol ASSSS SSSS  SSS2039m## - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+pid=2088
+[/STEP]
+[STEP]
+type=LeftClick
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_81.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_81.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_81.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_81.bmp
+windowTitle=*saisj Ghatol ASSSS SSSS  SSSS2039m# - Notepad
+windowClass=Notepad
+processName=Notepad.exe
+automationId=GrammarlyAssistantWindow
+name= 
+className=Window
+controlType=Custom
+xPath=Pane\t\tDesktop 2\pCustom\tGrammarlyAssistantWindow\t 
+pid=2088
+screenRect=0,0,1920,1080
+windowRelativeRect=9,9,1929,1089
+clickPointScreen=1890,2
+clickPointWindow=1899,11
+clickOffset=1890,2
+clickAnchorX=0.984375
+clickAnchorY=0.001851851852
+parentChain=Desktop 2
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_82.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_82.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_82.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_82.bmp
+vkCode=17
+vkName=Control
+scanCode=29
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=Windows PowerShell
+windowClass=CASCADIA_HOSTING_WINDOW_CLASS
+processName=WindowsTerminal.exe
+pid=4784
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_83.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_83.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_83.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_83.bmp
+vkCode=17
+vkName=Control
+scanCode=29
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=Windows PowerShell
+windowClass=CASCADIA_HOSTING_WINDOW_CLASS
+processName=WindowsTerminal.exe
+pid=4784
+[/STEP]
+[STEP]
+type=KeyDown
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_84.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_84.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_84.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_84.bmp
+vkCode=17
+vkName=Control
+scanCode=29
+extended=0
+isKeyUp=0
+modifiers=
+text=
+postDelay=0
+windowTitle=Windows PowerShell
+windowClass=CASCADIA_HOSTING_WINDOW_CLASS
+processName=WindowsTerminal.exe
+pid=4784
+[/STEP]
+[STEP]
+type=KeyUp
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_85.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_85.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_85.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_85.bmp
+vkCode=17
+vkName=Control
+scanCode=29
+extended=0
+isKeyUp=1
+modifiers=
+text=
+postDelay=0
+windowTitle=Windows PowerShell
+windowClass=CASCADIA_HOSTING_WINDOW_CLASS
+processName=WindowsTerminal.exe
+pid=4784
+[/STEP]
+[STEP]
+type=KeyCombo
+elementImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_86.bmp
+windowImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_86.bmp
+clickImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\elements\\element_86.bmp
+fullScreenImagePath=D:\\Download\\UiControlRecorder_keyboard_v2.3_accuracy_patch\\UiControlRecorder_keyboard_v2.3_updated\\bin\\Debug\\screenshots\\recording_2026-03-27 00_21_45\\window\\window_86.bmp
+vkCode=67
+vkName=C
+scanCode=46
+extended=0
+isKeyUp=0
+modifiers=Control
+text=
+postDelay=0
+windowTitle=Windows PowerShell
+windowClass=CASCADIA_HOSTING_WINDOW_CLASS
+processName=WindowsTerminal.exe
+pid=4784
+[/STEP]
